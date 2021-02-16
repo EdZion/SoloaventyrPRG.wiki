@@ -7,4 +7,6 @@ Idag har jag lyssnat på Magnus och försökt att förstå vad det är som händ
 ### 2021-02-02
 Idag har jag fixat med min databasexempel och även lagt till en links class som en början. Har även hjälp Isac med hans databas så att den ska fungera.
 ### 2021-02-15
-Fick hjälp idag med att börja med links tror att jag kan fixa så att man kan spela spelet till imorgon. 
+Fick hjälp idag med att börja med links tror att jag kan fixa så att man kan spela spelet till imorgon.
+### 2021-02-16
+Fixat med links så att det fungerar att visa upp de i GUI. Lagt till en controller som styr kontrollen mellan GUI och Links. 
